@@ -1,0 +1,12 @@
+/* Load Tailwind CSS base resets. */
+@tailwind base;
+/* Load Tailwind reusable component rules. */
+@tailwind components;
+/* Load Tailwind utility classes for layout, colors, and spacing. */
+@tailwind utilities;
+
+/* Ensure keyboard focus rings stay crisp and visible across light and dark modes. */
+:focus-visible {
+  outline: 2px solid #22d3ee;
+  outline-offset: 2px;
+}

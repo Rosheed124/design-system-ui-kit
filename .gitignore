@@ -1,0 +1,18 @@
+# Ignore downloaded packages
+node_modules/
+
+# Ignore Next.js build output
+.next/
+out/
+
+# Ignore environment secrets
+.env
+.env.local
+.env*.local
+
+# Ignore npm debug logs
+npm-debug.log*
+
+# Ignore TypeScript build metadata
+*.tsbuildinfo
+next-env.d.ts
